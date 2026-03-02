@@ -4,7 +4,6 @@ export default function ChargesSection() {
       <h1 className="text-2xl mb-6 font-medium">Charges explained</h1>
       <div className="md:grid md:grid-cols-2 md:gap-10">
         <div className="md:col-start-1 md:col-span-1">
-          
           <h2 className="mb-4">Securities/Commodities transaction tax</h2>
           <p className="text-xs text-gray-600 mb-3">
             Tax by the government when transacting on the exchanges. Charged as
@@ -175,12 +174,36 @@ export default function ChargesSection() {
             balance in your trading account.
           </p>
 
-          <h2 className="mb-4">Trading using 3-in-1 account with block functionality</h2>
+          <h2 className="mb-4">
+            Trading using 3-in-1 account with block functionality
+          </h2>
           <ul className="list-disc list-inside text-xs text-gray-600">
-              <li className="mb-3">Delivery & MTF Brokerage: 0.5% per executed order.</li>
-              <li className="mb-3">Intraday Brokerage: 0.05% per executed order.</li>
+            <li className="mb-3">
+              Delivery & MTF Brokerage: 0.5% per executed order.
+            </li>
+            <li className="mb-3">
+              Intraday Brokerage: 0.05% per executed order.
+            </li>
           </ul>
         </div>
+      </div>
+
+      <div>
+        <h3 className="mt-4 mb-2">Disclaimer</h3>
+        <p className="text-xs text-gray-600 mb-20">
+          For Delivery based trades, a minimum of ₹0.01 will be charged per
+          contract note. Clients who opt to receive physical contract notes will
+          be charged ₹20 per contract note plus courier charges. Brokerage will
+          not exceed the rates specified by SEBI and the exchanges. All
+          statutory and regulatory charges will be levied at actuals. Brokerage
+          is also charged on expired, exercised, and assigned options contracts.
+          Free investments are available only for our retail individual clients.
+          Companies, Partnerships, Trusts, and HUFs need to pay 0.1% or ₹20
+          (whichever is less) as delivery brokerage. A brokerage of 0.25% of the
+          contract value will be charged for contracts where physical delivery
+          happens. For netted off positions in physically settled contracts, a
+          brokerage of 0.1% will be charged.
+        </p>
       </div>
     </div>
   );
