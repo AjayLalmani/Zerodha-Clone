@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+@layer components {
+    .zerodha-btn {
+        @apply col-start-3 col-span-8 text-center 
+               hover:bg-[#224674] bg-[#387ed1] 
+               text-white font-medium 
+               mt-8 mx-auto px-6 py-2 mb-12
+               w-fit;
+    }
+
+    .zerodha-blue{
+        @apply text-[#387ed1] hover:text-[#224674]
+    }
+}

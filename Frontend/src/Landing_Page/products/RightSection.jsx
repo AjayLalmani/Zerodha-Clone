@@ -1,0 +1,16 @@
+export default function RightSection({title, paragraph, imgUrl, tagOne, tagTwo, demoUrl, learnMoreUrl, playUrl, appStoreUrl}){
+    return(
+        <div className="md:grid md:grid-cols-3 md:gap-20 mb-10 mt-10 px-10 lg:px-50">
+            <div className="md:col-start-1 md:col-span-1">
+                <h1 className="text-2xl font-medium opacity-80 mt-30">{title}</h1>
+                <p className="mt-3 text-base/8 opacity-70 mb-6">{paragraph}</p>
+                <a className="cursor-pointer text-[#387ed1] hover:text-[#224674]" href={learnMoreUrl}>{tagOne}</a>
+                <a className="cursor-pointer text-[#387ed1] hover:text-[#224674] ml-15" href={learnMoreUrl}>{tagTwo}</a>
+            </div>
+
+            <div className="md:col-start-2 md:col-span-2">
+                <img src={imgUrl} alt="" />
+            </div>
+        </div>
+    )
+}
