@@ -1,7 +1,10 @@
+import Hero from "./Hero"
+import CreateTicket from "./CreateTicket"
 export default function Support(){
     return(
-        <div>
-            <h1>Support</h1>
+        <div className="">
+            <Hero/>
+            <CreateTicket/>
         </div>
     )
 }
